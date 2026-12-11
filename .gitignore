@@ -1,0 +1,4 @@
+private-data/
+.env
+.env.*
+node_modules/
